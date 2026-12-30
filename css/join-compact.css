@@ -1,0 +1,42 @@
+@media (min-width: 768px) {
+  #join > div.relative.mx-auto {
+    gap: 2rem !important;
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+  }
+
+  #join [data-testid="join-title"] {
+    font-size: 5.5rem !important;
+    line-height: 0.86 !important;
+  }
+
+  #join [data-testid="join-title"] + div p:first-child {
+    margin-top: 1.25rem !important;
+    font-size: 1rem !important;
+  }
+
+  #join [data-testid="join-title"] + div p:nth-child(2) {
+    margin-top: 0.5rem !important;
+    font-size: 0.9rem !important;
+  }
+
+  #join [data-testid="join-button"] {
+    margin-top: 1.25rem !important;
+  }
+
+  #join > div.relative.mx-auto > div:last-child {
+    height: 24rem !important;
+  }
+}
+
+@media (max-width: 767px) {
+  #join > div.relative.mx-auto {
+    padding-top: 4rem !important;
+    padding-bottom: 2rem !important;
+  }
+
+  #join [data-testid="join-title"] {
+    font-size: 3.5rem !important;
+  }
+}
+
