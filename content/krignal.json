@@ -1,0 +1,249 @@
+﻿{
+  "_note": "Central editable content for the Krignal single page. Edit and refresh â€” no rebuild needed. Images live in /media. status: Draft (hidden) | Coming Soon | Published | Registration Open | Completed. Leave a url/image empty to hide it.",
+  "hero": {
+    "_note": "Placeholder montage built from Krignal and licensed photos. Replace src with Krignal's official brand video (muted MP4, H.264, ideally under 4 MB) and poster with its first frame.",
+    "video": {
+      "src": "media/krignal-hero-placeholder.mp4",
+      "poster": "media/krignal-hero-poster.webp",
+      "alt": "A montage of Krignal conversations, interviews and gatherings"
+    }
+  },
+  "tv": {
+    "channelUrl": "https://www.youtube.com/@KrignalTv",
+    "viewsVerifiedOn": "22 Dec 2026",
+    "_note": "Ranked by views across all 19 published videos on @KrignalTv, checked 22 Dec 2026.",
+    "videos": [
+    {
+      "id": "8jt4C9Jql94",
+      "title": "Krignal TV Ã— ET NOW Realty Conclave South",
+      "views": "",
+      "thumbnail": "https://i.ytimg.com/vi/8jt4C9Jql94/hqdefault.jpg"
+    },
+    {
+      "id": "TfkB_bhwse8",
+      "title": "Before Cinema Became an Industry, There Was AVM | AVM Shanmugam",
+      "views": "",
+      "thumbnail": "https://i.ytimg.com/vi/TfkB_bhwse8/hqdefault.jpg"
+    },
+    {
+      "id": "sGEe4d3w62E",
+      "title": "750 girl students. One extraordinary satellite mission. A story that reached space! ðŸš€ðŸ‡®ðŸ‡³",
+      "views": "",
+      "thumbnail": "https://i.ytimg.com/vi/sGEe4d3w62E/hqdefault.jpg"
+    },
+    {
+      "id": "HIF6k0Hrqps",
+      "title": "The Reality of the Fashion Industry | Rubeena Afroz | Krignal TV",
+      "views": "",
+      "thumbnail": "https://i.ytimg.com/vi/HIF6k0Hrqps/hqdefault.jpg"
+    },
+    {
+      "id": "ufRuiLht898",
+      "title": "A Young MLA Making a Difference? | TVK MLA Rhevanth P. Charan | Journeys That Inspire | Krignal TV",
+      "views": "",
+      "thumbnail": "https://i.ytimg.com/vi/ufRuiLht898/hqdefault.jpg"
+    }
+    ]
+  },
+  "formats": [
+    {
+      "key": "prm",
+      "name": "PRM â€” Professional Relationship Map",
+      "subtitle": "Professional Relationship Map",
+      "tagline": "Discover the people, relationships and connections behind extraordinary professional journeys.",
+      "status": "Coming Soon",
+      "episodeUrl": ""
+    },
+    {
+      "key": "match",
+      "name": "The Match Show",
+      "subtitle": "",
+      "tagline": "Exploring the partnerships, collaborations and business matches shaping the world.",
+      "status": "Coming Soon",
+      "episodeUrl": ""
+    },
+    {
+      "key": "ask",
+      "name": "Ask an Expert on Krignal",
+      "subtitle": "",
+      "tagline": "Real questions answered by experienced professionals and industry experts.",
+      "status": "Coming Soon",
+      "episodeUrl": ""
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "founder-mixers",
+      "name": "Founder Mixers",
+      "statement": "Relaxed, curated evenings where founders swap stories, spark ideas and leave with people worth calling back.",
+      "image": "media/exp-mixer.webp",
+      "alt": "People in conversation at an evening gathering",
+      "city": "",
+      "date": "",
+      "status": "Coming Soon",
+      "registrationUrl": ""
+    },
+    {
+      "id": "dinner-with-women-founders",
+      "name": "Dinner with Women Founders",
+      "statement": "An intimate table for women building businesses â€” honest conversations, real support and connections that last.",
+      "image": "media/exp-women.webp",
+      "alt": "Two women laughing over dinner",
+      "city": "",
+      "date": "",
+      "status": "Coming Soon",
+      "registrationUrl": ""
+    },
+    {
+      "id": "horse-theory-for-business",
+      "name": "The Horse Theory for Business",
+      "statement": "An experiential session that uses the Horse Theory to unlock fresh thinking on leadership, trust and teamwork.",
+      "image": "media/exp-horse.webp",
+      "alt": "A horse looking out of a stable window",
+      "city": "",
+      "date": "",
+      "status": "Coming Soon",
+      "registrationUrl": ""
+    },
+    {
+      "id": "investor-founder-connect",
+      "name": "Investor & Founder Connect",
+      "statement": "Founders and investors in candid conversation â€” fewer pitches, more real connections that grow into partnerships.",
+      "image": "media/exp-investor.webp",
+      "alt": "Two people talking over coffee",
+      "city": "",
+      "date": "",
+      "status": "Coming Soon",
+      "registrationUrl": ""
+    }
+  ],
+  "pastEvents": [
+    {
+      "id": "krignal-launch",
+      "name": "Krignal Launch",
+      "description": "The night Krignal and Krignal TV went live â€” leaders, founders and new voices sharing one room and one big idea.",
+      "status": "Completed",
+      "videoUrl": "",
+      "photos": [
+        {
+          "src": "media/hero-krignal-tv-launch.webp",
+          "alt": "Leaders unveiling Krignal TV at the Krignal Launch",
+          "position": "42% 35%"
+        }
+      ]
+    },
+    {
+      "id": "et-now-realty-conclave-south",
+      "name": "ET NOW Realty Conclave South",
+      "description": "Krignal TV on the conclave floor, capturing candid conversations with the people shaping real estate.",
+      "status": "Completed",
+      "videoUrl": "https://www.youtube.com/watch?v=8jt4C9Jql94",
+      "photos": [
+        {
+          "src": "media/event-et-now-realty-conclave-south.webp",
+          "alt": "Krignal TV interviewing a guest at the ET NOW Realty Conclave South",
+          "position": "50% 35%"
+        },
+        {
+          "src": "media/hero-et-now-red-carpet.webp",
+          "alt": "Krignal TV in conversation with a guest at the conclave",
+          "position": "62% 40%"
+        },
+        {
+          "src": "media/event-et-now-stage.webp",
+          "alt": "The ET NOW Realty Conclave South stage",
+          "position": "50% 50%"
+        }
+      ]
+    },
+    {
+      "id": "picklenow-times-network",
+      "name": "PickleNow by Times Network",
+      "description": "Where a fast-growing sport met business â€” trading boardrooms for courts, and conversations that flowed long after.",
+      "status": "Completed",
+      "videoUrl": "",
+      "photos": [],
+      "_rotation_note": "Additional past-event cards can be replaced with approved event content later."
+    },
+    {
+      "id": "krignal-community-gathering",
+      "name": "Krignal Community Gathering",
+      "description": "People, perspectives and possibilities coming together in one room.",
+      "status": "Completed",
+      "videoUrl": "",
+      "photos": [{
+        "src": "media/hero-india-nz-fta.webp",
+        "alt": "Krignal community gathering",
+        "position": "45% 35%"
+      }]
+    },
+    {
+      "id": "krignal-stage-conversations",
+      "name": "Krignal Stage Conversations",
+      "description": "Candid conversations and ideas that keep moving long after the event.",
+      "status": "Completed",
+      "videoUrl": "",
+      "photos": [{
+        "src": "media/event-et-now-stage.webp",
+        "alt": "Krignal stage conversations",
+        "position": "50% 50%"
+      }]
+    },
+    {
+      "id": "demo-event-1",
+      "name": "Demo Event 1",
+      "description": "Demo",
+      "status": "Completed",
+      "videoUrl": "https://www.youtube.com/watch?v=8jt4C9Jql94",
+      "photos": [{
+        "src": "media/s-team-laugh.webp",
+        "alt": "Demo Event 1",
+        "position": "50% 50%"
+      }]
+    },
+    {
+      "id": "demo-event-2",
+      "name": "Demo Event 2",
+      "description": "Demo",
+      "status": "Completed",
+      "videoUrl": "https://www.youtube.com/watch?v=QGg7f_-OdaM",
+      "photos": [{
+        "src": "media/s-dinner-laugh.webp",
+        "alt": "Demo Event 2",
+        "position": "50% 50%"
+      }]
+    }
+  ],
+  "community": {
+    "images": [
+      {
+        "src": "media/hero-krignal-tv-launch.webp",
+        "alt": "Guests at the Krignal Launch",
+        "position": "70% 30%"
+      },
+      {
+        "src": "media/hero-india-nz-fta.webp",
+        "alt": "Guests in conversation at a Krignal partner event",
+        "position": "45% 25%"
+      }
+    ]
+  },
+  "contact": {
+    "email": "connect@krignal.com",
+    "_note": "Carried over from the earlier Krignal site â€” confirm this is the approved public address."
+  },
+  "social": [
+    {
+      "platform": "youtube",
+      "label": "Krignal TV on YouTube",
+      "handle": "@KrignalTv",
+      "url": "https://www.youtube.com/@KrignalTv"
+    },
+    {
+      "platform": "instagram",
+      "label": "Krignal on Instagram",
+      "handle": "",
+      "url": ""
+    }
+  ]
+}
